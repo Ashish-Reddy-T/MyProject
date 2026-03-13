@@ -111,7 +111,7 @@ export default function App() {
 
       {/* Main Content */}
       <div className="flex-1 flex flex-col">
-        <TopBar currentAgent={currentAgent?.name || 'Dean Nelson'} />
+        <TopBar currentAgent={currentAgent?.name || 'Dean Nelson'} agentIsOnline={currentAgent?.isOnline ?? true} />
         <ChatInterface messages={messages} />
         <MessageInput
           onSendMessage={handleSendMessage}
